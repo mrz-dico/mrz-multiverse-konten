@@ -1,0 +1,10 @@
+{
+  "versi": "1",
+  "interval_detik": 6,
+  "banner": [
+    {"gambar": "banner-01-semua-akun.jpg", "tautan": ""},
+    {"gambar": "banner-02-masuk-cepat.jpg", "tautan": ""},
+    {"gambar": "banner-03-mode-gelap-terang.jpg", "tautan": ""},
+    {"gambar": "banner-04-tools-ai.jpg", "tautan": "https://www.instagram.com/mrz_dico/"}
+  ]
+}
