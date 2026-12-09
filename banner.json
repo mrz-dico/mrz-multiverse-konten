@@ -1,10 +1,21 @@
 {
-  "versi": "1",
-  "interval_detik": 6,
+  "versi": "2",
+  "interval_detik": 8,
+  "interval_detik_desktop": 8,
   "banner": [
     {"gambar": "banner-01-semua-akun.jpg", "tautan": ""},
+    {"gambar": "banner-05-ganti-akun.jpg", "tautan": ""},
     {"gambar": "banner-02-masuk-cepat.jpg", "tautan": ""},
+    {"gambar": "banner-06-satu-akun.jpg", "tautan": ""},
     {"gambar": "banner-03-mode-gelap-terang.jpg", "tautan": ""},
     {"gambar": "banner-04-tools-ai.jpg", "tautan": "https://www.instagram.com/mrz_dico/"}
+  ],
+  "banner_desktop": [
+    {"gambar": "desktop-01-semua-akun.jpg", "tautan": ""},
+    {"gambar": "desktop-05-ganti-akun.jpg", "tautan": ""},
+    {"gambar": "desktop-02-masuk-cepat.jpg", "tautan": ""},
+    {"gambar": "desktop-06-satu-akun.jpg", "tautan": ""},
+    {"gambar": "desktop-03-mode-gelap-terang.jpg", "tautan": ""},
+    {"gambar": "desktop-04-tools-ai.jpg", "tautan": "https://www.instagram.com/mrz_dico/"}
   ]
 }
